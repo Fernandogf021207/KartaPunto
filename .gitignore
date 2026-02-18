@@ -1,0 +1,34 @@
+# Secrets — NUNCA subir a git
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Output / datos generados
+*.csv
+*.xlsx
+*.db
+*.db-shm
+*.db-wal
+
+# Binarios compilados de Go
+*.exe
+bot.exe
+
+# Archivos temporales / notas internas
+hito_2.md
+hito_3.md
+Documentacion.md
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
